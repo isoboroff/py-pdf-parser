@@ -21,9 +21,8 @@ dependencies = [
 ]
 
 [tool.setuptools.packages.find]
-where = ["py_pdf_parser"]  # Or ["src"] if your code lives inside a src/ directory
-exclude=["tests", "tests.*", "docs", "docs.*"]
-namespaces = false
+where = ["."]
+include = ["py_pdf_parser*"]
 
 [dependency-groups]
 dev = [
